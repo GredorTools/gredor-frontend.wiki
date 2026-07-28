@@ -1,25 +1,3 @@
-## Innehåll
-<!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
-
-- [Gredors kontext](#gredors-kontext)
-- [Implementationen](#implementationen)
-   * [Uppdelning mellan frontend och backend](#uppdelning-mellan-frontend-och-backend)
-   * [Datamodell](#datamodell)
-- [Val av ramverk](#val-av-ramverk)
-   * [Vue](#vue)
-   * [Bootstrap](#bootstrap)
-- [Utvecklingsprinciper](#utvecklingsprinciper)
-   * [Bibliotek och andra slags beroenden](#bibliotek-och-andra-slags-beroenden)
-   * [Spårning](#spårning)
-   * [AI](#ai)
-- [Funktionalitet](#funktionalitet)
-   * [Spamskydd](#spamskydd)
-   * [Responsiv design, mobilstöd och tillgänglighet](#responsiv-design-mobilstöd-och-tillgänglighet)
-- [Konsekvenser av Bolagsverkets kommande årsredovisningstjänst](#konsekvenser-av-bolagsverkets-kommande-årsredovisningstjänst)
-
-<!-- TOC end -->
-
-
 ## Gredors kontext
 Gredor utvecklades i syfte att vara ett kostnadsfritt alternativ för digitala årsredovisningar, främst för de småföretagare som tidigare skickat in på papper för att de inte velat betala för digitala lösningar. Tjänsten har stöd för K2-årsredovisningar utan revisionsberättelse, då det är dessa som passar in bäst på målgruppen och det finns fördelar med att hålla verktyget och utvecklingsprocessen enkla. Gredor blev godkänt för årsredovisningar inom dessa avgränsningar av Bolagsverket hösten 2025, och öppnade 1 februari 2026.
 
