@@ -50,7 +50,7 @@ LLM-verktyg har använts vid vissa tillfällen under utvecklingen av Gredor, på
 - AI-verktyg används inte till generering av ljud-/bildmedia
 - Kodbasen och artekfakter är riktade till människor (dvs ingen AGENTS.md eller liknande, sen får man såklart inkludera "människodokumentation" i AI-modellers kontext)
 
-Text som visas för användaren behöver ofta justeras efter generering, i och med att många av de populärerna LLM:erna brukar generera text som är överdrivet klyschig och marknadsförande (om man inte instruerar bort det), samt att texten ofta missar de viktiga sakerna att kommunicera.
+Text som visas för användaren behöver ofta justeras efter generering, i och med att många av de populära LLM:erna brukar generera text som är överdrivet klyschig och marknadsförande (om man inte instruerar bort det), samt att texten ofta missar de viktiga sakerna att kommunicera.
 
 
 ## Funktionalitet
