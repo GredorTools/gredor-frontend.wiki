@@ -48,7 +48,7 @@ Ingen spårning i stil med Google Analytics eller Matomo i frontenden. Men årsr
 LLM-verktyg har använts vid vissa tillfällen under utvecklingen av Gredor, på både gott och ont. Följande principer har då följts, och ska fortsätta följas:
 - All genererad kod har en människa granskat och förstått sig på
 - AI-verktyg används inte till generering av ljud-/bildmedia
-- Kodbasen och artekfakter är riktade till människor (dvs ingen AGENTS.md eller liknande, sen får man såklart inkludera "människodokumentation" i AI-modellers kontext)
+- Kodbas, dokumentation och artekfakter är riktade till människor (dvs ingen AGENTS.md eller liknande, sen får man såklart inkludera "människodokumentation" i AI-modellers kontext)
 
 Text som visas för användaren behöver ofta justeras efter generering, i och med att många av de populära LLM:erna brukar generera text som är överdrivet klyschig och marknadsförande (om man inte instruerar bort det), samt att texten ofta missar de viktiga sakerna att kommunicera.
 
@@ -60,6 +60,8 @@ Kostnadsfria tjänster lär löpa större risk för att missbrukas. Största ris
 
 - Man kan bara ladda upp årsredovisningar till sitt egna "eget utrymme" hos Bolagsverket, inte andras
 - Det lär vara mindre attraktivt att missbruka systemet om man behöver avslöja vem man är (förutsatt att man inte använder ett kapat BankID)
+
+Legimiteringar sparas i backenden i 7 dygn och raderas sedan. Har man som användare legimiterat sig behöver man inte göra det igen så länge man har kvar cookien som sparats samt att dessa 7 dygn inte har passerat.
 
 ### Responsiv design, mobilstöd och tillgänglighet
 Gredor är byggt för att dra nytta av viewports med bredd på minst 1366px men funkar bäst på ännu bredare viewports.
