@@ -1,4 +1,4 @@
-## Gredors kontext
+## Bakgrund och sammanhang
 Gredor utvecklades i syfte att vara ett kostnadsfritt alternativ för digitala årsredovisningar, främst för de småföretagare som tidigare skickat in på papper för att de inte velat betala för digitala lösningar. Tjänsten har stöd för K2-årsredovisningar för aktiebolag utan krav på revisionsberättelse, då det är dessa som passar in bäst på huvudmålgruppen och det finns fördelar med att hålla verktyget och utvecklingsprocessen enkla. Gredor blev godkänt för årsredovisningar inom dessa avgränsningar av Bolagsverket hösten 2025, och öppnade 1 februari 2026.
 
 I praktiken kan Gredor även konkurrera med betaltjänster för digitala årsredovisningar, även om det inte är det ursprungliga syftet.
@@ -6,7 +6,7 @@ I praktiken kan Gredor även konkurrera med betaltjänster för digitala årsred
 Se [Bolagsverkets hemsida](https://bolagsverket.se/apierochoppnadata/lamnaforetagsinformation/digitalinlamningavarsredovisningochrevisionsberattelse.5935.html) för information och dokumentation om den mottagande tjänsten som Gredor är ansluten till.
 
 
-## Implementationen
+## Grunder i implementationen
 
 ### Uppdelning mellan frontend och backend
 
