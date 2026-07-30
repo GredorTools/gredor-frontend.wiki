@@ -3,6 +3,8 @@ Gredor utvecklades i syfte att vara ett kostnadsfritt alternativ för digitala �
 
 I praktiken kan Gredor även konkurrera med betaltjänster för digitala årsredovisningar, även om det inte är det ursprungliga syftet.
 
+Se [Bolagsverkets hemsida](https://bolagsverket.se/apierochoppnadata/lamnaforetagsinformation/digitalinlamningavarsredovisningochrevisionsberattelse.5935.html) för information och dokumentation om den mottagande tjänsten som Gredor är ansluten till.
+
 
 ## Implementationen
 
@@ -61,7 +63,7 @@ Kostnadsfria tjänster lär löpa större risk för att missbrukas. Största ris
 - Man kan bara ladda upp årsredovisningar till sitt egna "eget utrymme" hos Bolagsverket, inte andras
 - Det lär vara mindre attraktivt att missbruka systemet om man behöver avslöja vem man är (förutsatt att man inte använder ett kapat BankID)
 
-Legimiteringar sparas i backenden i 7 dygn och raderas sedan. Har man som användare legimiterat sig behöver man inte göra det igen så länge man har kvar cookien som sparats samt att dessa 7 dygn inte har passerat.
+Legitimeringar sparas i backenden i 7 dygn och raderas sedan. Har man som användare legimiterat sig behöver man inte göra det igen så länge man har kvar cookien som sparats samt att dessa 7 dygn inte har passerat.
 
 ### Responsiv design, mobilstöd och tillgänglighet
 Gredor är byggt för att dra nytta av viewports med bredd på minst 1366px men funkar bäst på ännu bredare viewports.
