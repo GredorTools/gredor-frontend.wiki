@@ -1,1 +1,4 @@
-Welcome to the gredor-frontend wiki!
+Välkommen till wikin!
+
+## Sidor
+Se sidomenyn.
