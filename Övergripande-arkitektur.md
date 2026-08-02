@@ -46,6 +46,8 @@ Ingen spårning i stil med Google Analytics eller Matomo i frontenden. Men årsr
 ### Automatiserad testning
 `gredor-frontend` automattestas med Cypress. Alla kombinationerna av operativsystemen Windows/macOS/Ubuntu och webbläsarna Edge/Firefox/Chrome testas, dessutom testas både nuvarande version och beta-versionen av varje webbläsare. På så sätt uppnås en hyfsad täckning av användarnas miljöer. Testerna körs på varje PR, samt nattligen på master-grenen.
 
+Egentligen hade det varit bättre med en blandning av enhetstester och Cypress-tester, istället för att Cypresstesterna ska vara mer eller mindre heltäckande, men nu är det som det är.
+
 ### AI
 LLM-verktyg har använts vid vissa tillfällen under utvecklingen av Gredor, på både gott och ont. Följande principer har då följts, och ska fortsätta följas:
 - All genererad kod har en människa granskat och förstått sig på
