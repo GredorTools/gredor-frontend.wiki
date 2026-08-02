@@ -1,3 +1,3 @@
 Välkommen till wikin!
 
-Se sidomenyn.
+Du hittar länkarna till de olika sidorna i sidomenyn.
