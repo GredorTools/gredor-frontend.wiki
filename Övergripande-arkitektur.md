@@ -48,13 +48,13 @@ Ingen spårning i stil med Google Analytics eller Matomo i frontenden. Men årsr
 
 Egentligen hade det varit bättre med en blandning av enhetstester och Cypress-tester, istället för att Cypresstesterna ska vara mer eller mindre heltäckande, men nu är det som det är.
 
-### AI
+### Generativ AI
 LLM-verktyg har använts vid vissa tillfällen under utvecklingen av Gredor, på både gott och ont. Följande principer har då följts, och ska fortsätta följas:
 - All genererad kod har en människa granskat och förstått sig på
 - AI-verktyg används inte till generering av ljud-/bildmedia
-- Kodbas, dokumentation och artekfakter är riktade till människor (dvs ingen AGENTS.md eller liknande, sen får man såklart inkludera "människodokumentation" i AI-modellers kontext)
+- Kodbas, dokumentation och artefakter är riktade till människor (dvs ingen AGENTS.md eller liknande, sen får man såklart inkludera "människodokumentation" i generativa AI-modellers kontext)
 
-Text som visas för användaren behöver ofta justeras efter generering, i och med att många av de populära LLM:erna brukar generera text som är överdrivet klyschig och marknadsförande (om man inte instruerar bort det), samt att texten ofta missar de viktiga sakerna att kommunicera.
+Text som visas för användaren behöver ofta justeras efter generering, i och med att många av de populära språkmodellerna brukar generera text som är överdrivet klyschig och marknadsförande (om man inte instruerar bort det), samt att texten ofta missar de viktiga sakerna att kommunicera. Detsamma
 
 
 ## Funktionalitet
