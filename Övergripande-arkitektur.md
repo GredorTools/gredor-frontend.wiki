@@ -68,7 +68,7 @@ Kostnadsfria tjänster lär löpa större risk för att missbrukas. Största ris
 Legitimeringar sparas i backenden i 7 dygn och raderas sedan. Har man som användare legimiterat sig behöver man inte göra det igen så länge man har kvar cookien som sparats samt att dessa 7 dygn inte har passerat.
 
 ### Responsiv design, mobilstöd och tillgänglighet
-Gredor är byggt för att dra nytta av viewports med bredd på minst 1366px men funkar bäst på ännu bredare viewports.
+Gredor är byggt för att dra nytta av viewports med bredd på minst 1366px men funkar bäst på ännu bredare viewports. En grundläggande designaspekt har varit att det ska finnas en inmatningsvy till vänster och en förhandsgranskningsvy till höger.
 
 Det finns i dagsläget inga planer för mobilstöd då det är svårt att få till på ett bra sätt med Gredors uppdelning mellan inmatning och förhandsgranskning. Detta innebär dock också att det tyvärr kan vara svårt att använda Gredor om man använder tillgänglighetsverktyg eller liknande för att skala upp skärmen.
 
