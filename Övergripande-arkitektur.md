@@ -44,7 +44,7 @@ Alla produktionsberoenden ingår i den byggda artefakten. Det vill säga, inga s
 Ingen spårning i stil med Google Analytics eller Matomo i frontenden. Men årsredovisningar som skickats in till Bolagsverket blir allmän och offentlig handling; om man vill följa upp hur Gredor-årsredovisningar ser ut i verkligheten kan man hämta dem från [Bolagsverkets värdefulla datamängder](https://bolagsverket.se/apierochoppnadata/hamtaforetagsinformation/vardefulladatamangder.5294.html).
 
 ### Automatiserad testning
-`gredor-frontend` automattestas med Cypress. Alla kombinationerna av operativsystemen Windows/macOS/Ubuntu och webbläsarna Edge/Firefox/Chrome testas, dessutom testas både nuvarande version och beta-versionen av varje webbläsare. På så sätt uppnås en hyfsad täckning av användarnas miljöer. Testerna körs på varje PR, samt nattligen på master-grenen.
+`gredor-frontend` automattestas med Cypress. Många kombinationer av operativsystemen Windows/macOS/Ubuntu och webbläsarna Edge/Firefox/Chrome testas, dessutom testas både nuvarande version och beta-versionen av varje webbläsare. På så sätt uppnås en hyfsad täckning av användarnas miljöer. Testerna körs på varje PR, samt nattligen på master-grenen.
 
 Egentligen hade det varit bättre med en blandning av enhetstester och Cypress-tester, istället för att Cypresstesterna ska vara mer eller mindre heltäckande, men nu är det som det är.
 
