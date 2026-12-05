@@ -62,8 +62,8 @@ Text som visas för användaren behöver ofta justeras efter generering, i och m
 ### Spamskydd
 Kostnadsfria tjänster lär löpa större risk för att missbrukas. Största risken skulle vara att någon får för sig att jävlas och ladda upp en stor mängd årsredovisningar till en massa olika personers "egna utrymmen" hos Bolagsverket. Gredor använder sig av BankID-legitimering vilket skyddar mot spam på två sätt:
 
-- Man kan bara ladda upp årsredovisningar till sitt egna "eget utrymme" hos Bolagsverket, inte andras
 - Det lär vara mindre attraktivt att missbruka systemet om man behöver avslöja vem man är (förutsatt att man inte använder ett kapat BankID)
+- Uppladdarens personnummer kopplas till årsredovisningshandlingen hos Bolagsverket; de bör i sin tur kunna vidta åtgärder som t.ex. blockering/rensning av dessa handlingar
 
 Legitimeringar sparas i backenden i 7 dygn och raderas sedan. Har man som användare legimiterat sig behöver man inte göra det igen så länge man har kvar cookien som sparats samt att dessa 7 dygn inte har passerat.
 
